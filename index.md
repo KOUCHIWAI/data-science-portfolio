@@ -23,7 +23,7 @@ My contributions included applying the shared annotation protocol to an assigned
 
 ### Visualization
 
-![Governance pain points and events discussed in the Guangzhou e-bike dataset](TermProject/演示/figures/02-governance-challenges-events-and-outcomes.png)
+[Governance pain points and events discussed in the Guangzhou e-bike dataset](https://github.com/KOUCHIWAI/data-science-project/blob/3c97e4c6946df447122793fc3384bbc0b2a0d668/figures/02-governance-challenges-events-and-outcomes.png))
 
 The pie charts summarize main-category label shares, while the surrounding word clouds highlight additional issue and event labels.
 
@@ -40,7 +40,7 @@ These findings identify prominent concerns in the collected discussions and sugg
 The results describe the collected texts and their assigned labels. Platform participation and search criteria limit representativeness. Model reliability also varies by dimension: stance classification had a micro-F1 of 0.45, so stakeholder comparisons remain exploratory. Label shares are not percentages of residents, and district mention counts do not establish actual incident rates or local risk.
 
 ### Project Repository
-[View the code and README]([https://github.com/KOUCHIWAI/data-science-project.git])
+[View the code and README](https://github.com/KOUCHIWAI/data-science-project.git)
 
 ### Status
 
