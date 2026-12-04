@@ -23,9 +23,13 @@ My contributions included applying the shared annotation protocol to an assigned
 
 ### Visualization
 
-[Governance pain points and events discussed in the Guangzhou e-bike dataset](https://github.com/KOUCHIWAI/data-science-project/blob/3c97e4c6946df447122793fc3384bbc0b2a0d668/figures/02-governance-challenges-events-and-outcomes.png))
+[Governance pain points and events discussed in the Guangzhou e-bike dataset](https://github.com/KOUCHIWAI/data-science-project/tree/24caa1643a7e7d748db24f62464a7a08b16b0cca/Visual%20diagrams))
 
-The pie charts summarize main-category label shares, while the surrounding word clouds highlight additional issue and event labels.
+ - Main result figures used in the report
+ - Composite: district map plus location word clouds 
+ - Validation design: what was compared against what 
+ - Agreement and macro-F1 summary                    
+ - One confusion matrix per coded dimension          
 
 ### Findings
 
