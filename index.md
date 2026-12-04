@@ -19,8 +19,6 @@ What governance pain points and incidents appear in online discussions about e-b
 
 Our team collected public posts and comments, cleaned the text, and used a large language model to identify speakers, stances, governance issues, incidents, locations, and suggestions. We evaluated model-generated labels against human annotations and explored the results using Sankey diagrams, pie charts, word clouds, maps, and heatmaps.
 
-My contributions included applying the shared annotation protocol to an assigned sample, discussing ambiguous cases, computing and visualizing confusion matrices, and revising the final presentation to explain the findings and their limitations clearly.
-
 ### Visualization
 
 [Governance pain points and events discussed in the Guangzhou e-bike dataset](https://github.com/KOUCHIWAI/data-science-project/tree/24caa1643a7e7d748db24f62464a7a08b16b0cca/Visual%20diagrams))
