@@ -4,12 +4,12 @@ I am developing skills in Python, data analysis, and visualization.
 
 ## Technical Skills
 
-- Python and data processing
-- Data cleaning and exploratory data analysis
-- Data visualization
-- GitHub and project documentation
+- **Programming & Databases:** Python (Pandas, NumPy, Scikit-learn)
+- **Data cleaning and exploratory data analysis**
+- **Data visualization:** Matplotlib, Seaborn
+- **Tools & Documentation:** Git, GitHub, Jupyter Notebook, Technical Report Writing
 
-## Featured Project: Identifying and Analyzing Governance Pain Points and Incidents of E-bikes Based on Online Community Platform Data: A Case Study of Guangzhou, China
+## Featured Project 1: Identifying and Analyzing Governance Pain Points and Incidents of E-bikes Based on Online Community Platform Data: A Case Study of Guangzhou, China
 
 ### Research Question
 
